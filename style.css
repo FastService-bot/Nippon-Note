@@ -1,0 +1,86 @@
+:root { 
+    --primary: #0a192f; 
+    --accent: #c5a059; 
+}
+
+* { box-sizing: border-box; }
+
+body { 
+    font-family: 'Hind Siliguri', sans-serif !important; 
+    background-color: #eef2f5; 
+    margin: 0; 
+    padding: 20px; 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* কন্টেইনারের গ্রেডিয়েন্ট কোড - এটি আপনার ব্যাকগ্রাউন্ড সাদা থেকে হালকা নীলাভ করবে */
+.app-container { 
+    max-width: 500px; 
+    width: 100%;
+    /* ব্যাকগ্রাউন্ড গ্রেডিয়েন্ট এখানে ফিক্সড করা হলো */
+    background: linear-gradient(180deg, #ffffff 0%, #b0bec5 100%) !important; 
+    padding: 35px; 
+    border-radius: 25px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.logo-box { text-align: center; margin-bottom: 25px; }
+
+.app-logo { 
+    width: 150px !important; 
+    height: auto !important; 
+    display: block !important; 
+    margin: 0 auto 15px auto !important; 
+    border-radius: 15px;
+}
+
+h1 { 
+    color: var(--primary); 
+    font-size: 26px; 
+    font-weight: 700; 
+    text-transform: uppercase;
+    margin: 0;
+    text-align: center;
+}
+
+input, textarea { 
+    width: 100%; 
+    padding: 15px; 
+    margin-bottom: 15px; 
+    border: 1px solid #ced4da; 
+    border-radius: 10px; 
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.6);
+}
+
+button { 
+    width: 100%; 
+    padding: 15px; 
+    background: var(--primary); 
+    color: var(--accent); 
+    border: none; 
+    border-radius: 10px; 
+    font-weight: 700; 
+    cursor: pointer; 
+    /* এখানে ফন্ট ফ্যামিলি যোগ করা হয়েছে */
+    font-family: 'Hind Siliguri', sans-serif !important; 
+    font-size: 17px;
+}
+
+#search { 
+    border: 2px solid var(--accent); 
+    margin-top: 20px; 
+}
+
+.song-card { 
+    background: #ffffff; 
+    border-left: 5px solid var(--accent); 
+    padding: 20px; 
+    margin-top: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}

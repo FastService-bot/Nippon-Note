@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Nippon Note</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+    <div class="logo-box">
+        <img src="logo.png" alt="Logo" class="app-logo">
+        <h1>Nippon Note</h1>
+    </div>
+    
+    <input type="text" id="title" placeholder="গানের শিরোনাম...">
+    <textarea id="lyrics" rows="4" placeholder="লিরিক্স এখানে লিখুন..."></textarea>
+    <button onclick="saveSong()">সংরক্ষণ করুন</button>
+    
+    <input type="text" id="search" onkeyup="searchSongs()" placeholder="🔍 গান খুঁজুন...">
+    <div id="songList"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
